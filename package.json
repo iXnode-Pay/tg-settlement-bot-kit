@@ -1,0 +1,12 @@
+{
+  "name": "tg-settlement-bot-kit",
+  "private": true,
+  "type": "module",
+  "description": "Local demo of a headless settlement chat bot. Memory data only.",
+  "scripts": {
+    "demo": "node examples/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
